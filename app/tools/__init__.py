@@ -1,0 +1,1 @@
+"""Tool registry and executable tools for the Doorman application."""
